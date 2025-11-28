@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
@@ -941,5 +941,6 @@
       lastTouchEnd = now;
     }, false);
   </script>
+  <a href="https://play.google.com/store/apps/details?id=com.dts.freefireth&hl=es_US">OPEN FREE FIRE</a>
 </body>
 </html>
